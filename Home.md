@@ -1,4 +1,4 @@
 ## Examples
 
-## Want to learn more?
-[Terminology](https://github.com/Molbie/Outlaw/wiki/Terminology)
+## Library
+[Want to learn more?](https://github.com/Molbie/Outlaw/wiki/Terminology)

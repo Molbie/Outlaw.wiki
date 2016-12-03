@@ -1,4 +1,4 @@
-## Basic Types
+## Base Supported Types
 `Bool`,  
 `String`, `Character`,  
 `Float`, `Double`,  

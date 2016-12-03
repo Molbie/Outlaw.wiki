@@ -1,0 +1,1 @@
+TODO: show examples of extracting values using a context. explain how contexts can be used for decision making (include/exclude properties) or as a way to create base/dependency objects before applying values (core data).

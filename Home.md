@@ -1,9 +1,11 @@
-## Examples
+## Basics
 [Built-in Types](https://github.com/Molbie/Outlaw/wiki/Types)  
 [Enums](https://github.com/Molbie/Outlaw/wiki/Enums)  
 [Custom Types](https://github.com/Molbie/Outlaw/wiki/Custom-Types)  
 [Serializing](https://github.com/Molbie/Outlaw/wiki/Serializing)  
 [Updating](https://github.com/Molbie/Outlaw/wiki/Updating)  
+
+## Advanced
 [Transformations](https://github.com/Molbie/Outlaw/wiki/Transformations)  
 
 ## Learn More

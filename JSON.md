@@ -26,8 +26,8 @@ let data = collection.jsonData()
 ## Parsing
 Using similar syntax for extracting data, you can parse your JSON using:
 ```swift
-let jsonDictionary: [String: Any] = try JSON.value(from: data)
-let jsonArray: [Any] = try JSON.value(from: data)
+let jsonDictionary: [String: String] = try JSON.value(from: data)
+let jsonArray: [String] = try JSON.value(from: data)
 ```
 What if your root data isn't an `Array` or `Dictionary`? No problem! `Outlaw` can parse fragments of any type that conforms to `Value` as well:
 ```swift

@@ -7,6 +7,7 @@
 
 ## Advanced
 [Transformations](https://github.com/Molbie/Outlaw/wiki/Transformations)  
+[Contexts](https://github.com/Molbie/Outlaw/wiki/Contexts)  
 
 ## Learn More
 [Error Handling](https://github.com/Molbie/Outlaw/wiki/Error-Handling)  

@@ -1,5 +1,5 @@
 ## Errors
-[OutlawError](https://github.com/Molbie/Outlaw/blob/master/Sources/Core/OutlawError.swift) - A list of all errors that can be thrown by `Outlaw`.
+[OutlawError](https://github.com/Molbie/Outlaw/blob/master/Sources/Core/OutlawError.swift) - A list of all errors that can be thrown by `Outlaw`. For a list of possible errors, see [Error Handling](https://github.com/Molbie/Outlaw/wiki/Error-Handling)  
 
 ## Types
 [Value](https://github.com/Molbie/Outlaw/blob/master/Sources/Protocols/Value.swift)  

@@ -1,5 +1,6 @@
 ## Examples
 [Built-in Types](https://github.com/Molbie/Outlaw/wiki/Types)  
+[Enums](https://github.com/Molbie/Outlaw/wiki/Enums)  
 [Custom Types](https://github.com/Molbie/Outlaw/wiki/Custom-Types)  
 
 ## Learn More

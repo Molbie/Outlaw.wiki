@@ -14,13 +14,27 @@ This is the main protocol to be used for allowing your custom type to be extract
 
 ```swift
 extension User: Value {
-     static func value(from object: Any) throws -> User {
-        guard let data = object as? [String: Any] else {
-            throw OutlawError.typeMismatch(expected: [String: Any].self, actual: type(of: object))
+    static func value(from object: Any) throws -> User {
+        let id: Int
+        let name: String
+        let email: String
+        
+        // values are in a Dictionary
+        if let data = object as? Extractable {
+            id = try data.value(for: "id")
+            name = try data.value(for: "name")
+            email = try data.value(for: "email")
         }
-        let id: String = try data.value(for: "id")
-        let name: String = try data.value(for: "name")
-        let email: String = try data.value(for: "email")
+        // values are in an Array
+        else if let data = object as? IndexExtractable {
+            id = try data.value(for: 0)
+            name = try data.value(for: 1)
+            email = try data.value(for: 2)
+        }
+        else {
+            let expectedType = "Extractable or IndexExtractable"
+            throw OutlawError.typeMismatch(expected: expectedType, actual: type(of: object))
+        }
         
         return User(id: id, name: name, email: email)
     }

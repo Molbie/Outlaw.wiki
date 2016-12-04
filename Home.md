@@ -3,6 +3,7 @@
 [Enums](https://github.com/Molbie/Outlaw/wiki/Enums)  
 [Custom Types](https://github.com/Molbie/Outlaw/wiki/Custom-Types)  
 [Serializing](https://github.com/Molbie/Outlaw/wiki/Serializing)  
+[Updating](https://github.com/Molbie/Outlaw/wiki/Updating)  
 
 ## Learn More
 [Error Handling](https://github.com/Molbie/Outlaw/wiki/Error-Handling)  

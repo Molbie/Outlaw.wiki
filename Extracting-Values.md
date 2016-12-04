@@ -1,0 +1,1 @@
+TODO: show examples of protocols Extractable and IndexExtractable.

@@ -1,5 +1,6 @@
 ## Examples
 [Base Types](https://github.com/Molbie/Outlaw/wiki/Types)  
+[Custom Types](https://github.com/Molbie/Outlaw/wiki/Custom-Types)  
 
 ## Library
 [Error Handling](https://github.com/Molbie/Outlaw/wiki/Error-Handling)  

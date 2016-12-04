@@ -1,4 +1,4 @@
-## Base Supported Types
+## Built-in Supported Types
 `Bool`,  
 `String`, `Character`,  
 `Float`, `Double`,  

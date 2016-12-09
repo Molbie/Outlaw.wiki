@@ -3,7 +3,7 @@
 [Enums](https://github.com/Molbie/Outlaw/wiki/Enums)  
 [Custom Types](https://github.com/Molbie/Outlaw/wiki/Custom-Types)  
 [Serializing](https://github.com/Molbie/Outlaw/wiki/Serializing)  
-[Deserializing](https://github.com/Molbie/Outlaw/wiki/Custom-Types)
+[Deserializing](https://github.com/Molbie/Outlaw/wiki/Custom-Types)  
 [Updating](https://github.com/Molbie/Outlaw/wiki/Updating)  
 
 ## Advanced

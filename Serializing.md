@@ -13,11 +13,11 @@ struct User {
 ```swift
 extension User: Serializable {
      func serialized() -> [String: Any] {
-          return {
+          return [
                "id": id,
                "name": name,
                "email": email
-          }
+          ]
      }
 }
 ```
